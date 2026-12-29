@@ -28,7 +28,7 @@ YouTube: [https://youtube.com/@ZoneTools](https://youtube.com/@ZoneTools)
 
 Native C++ packet-processing engine and build based on the WinDivert driver. Written from scratch to keep things lightweight, fast, and free of heavy runtime layers like Cygwin.
 
-YouTube: [https://youtube.com](https://youtube.com/@ZoneTools)
+YouTube: [https://youtube.com/@ZoneTools](https://youtube.com/@ZoneTools)
 
 ### What's included
 
